@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <!-- Shield body -->
+  <path d="M32 4 L56 14 L56 34 C56 47 44 57 32 60 C20 57 8 47 8 34 L8 14 Z"
+        fill="url(#shieldGrad)" />
+  <!-- Shield inner darker layer -->
+  <path d="M32 10 L50 18 L50 34 C50 44 42 52 32 55 C22 52 14 44 14 34 L14 18 Z"
+        fill="url(#innerGrad)" opacity="0.6"/>
+  <!-- Left code bracket < -->
+  <path d="M22 24 L16 32 L22 40" stroke="#e9d5ff" stroke-width="3.2"
+        stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Right code bracket > -->
+  <path d="M42 24 L48 32 L42 40" stroke="#e9d5ff" stroke-width="3.2"
+        stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  <!-- Lightning bolt / AI spark -->
+  <path d="M35 21 L28 33 L34 33 L29 43 L37 29 L31 29 Z"
+        fill="#c4b5fd" opacity="0.95"/>
+  <!-- Gradient definitions -->
+  <defs>
+    <linearGradient id="shieldGrad" x1="32" y1="4" x2="32" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#7c3aed"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </linearGradient>
+    <linearGradient id="innerGrad" x1="32" y1="10" x2="32" y2="55" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#6d28d9"/>
+    </linearGradient>
+  </defs>
+</svg>

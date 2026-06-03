@@ -1,0 +1,22 @@
+pipeline {
+    agent any 
+    stages {
+        stage('Build') {
+            steps {
+                echo 'Building the application...'
+                // sh 'mvn clean package' # e.g., for Java/Maven
+            }
+        }
+        stage('Test') {
+            steps {
+                echo 'Running tests...'
+                // sh 'npm test' # e.g., for Node.js
+            }
+        }
+        stage('Deploy') {
+            steps {
+                echo 'Deploying to production...'
+            }
+        }
+    }
+}

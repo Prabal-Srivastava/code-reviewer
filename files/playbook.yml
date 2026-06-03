@@ -1,0 +1,27 @@
+---
+# 1. Target group and global settings
+- name: Configure web servers
+  hosts: webservers
+  become: true
+
+  # 2. Sequential list of automation tasks
+  tasks:
+    - name: Ensure Nginx is installed (Ubuntu/Debian)
+      ansible.builtin.apt:
+        name: nginx
+        state: present
+        update_cache: true
+
+    - name: Copy custom web page index
+      ansible.builtin.copy:
+        src: files/index.html
+        dest: /var/www/html/index.html
+        owner: www-data
+        group: www-data
+        mode: '0644'
+
+    - name: Ensure Nginx service is running and enabled
+      ansible.builtin.service:
+        name: nginx
+        state: started
+        enabled: true
